@@ -135,12 +135,14 @@ Results are automatically saved in the `results/` directory as Excel files. You 
 If you use this code in your research, please cite our paper:
 
 ```bibtex
-@article{grover2025curvgad,
-  title={CurvGAD: Leveraging Curvature for Enhanced Graph Anomaly Detection},
-  author={Grover, Karish and Gordon, Geoffrey J. and Faloutsos, Christos},
-  journal={arXiv preprint arXiv:2502.08605},
-  year={2025},
-  conference={ICML 2025}
+@misc{grover2025curvgadleveragingcurvatureenhanced,
+      title={CurvGAD: Leveraging Curvature for Enhanced Graph Anomaly Detection}, 
+      author={Karish Grover and Geoffrey J. Gordon and Christos Faloutsos},
+      year={2025},
+      eprint={2502.08605},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2502.08605}, 
 }
 ```
 
